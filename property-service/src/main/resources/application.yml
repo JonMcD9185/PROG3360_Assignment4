@@ -1,0 +1,36 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: property-service
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: always
+  info:
+    env:
+      enabled: true
+  tracing:
+    sampling:
+      probability: 1.0
+  zipkin:
+    tracing:
+      endpoint: http://localhost:9411/api/v2/spans
+
+info:
+  app:
+    name: property-service
+    description: Domexa Rentals property management core service
+    version: 1.0.0
+  team: domexa-observability
+  environment: local
+
+logging:
+  pattern:
+    correlation: "[%X{traceId:-},%X{spanId:-}] "

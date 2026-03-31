@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: "Domexa Dashboards"
+    orgId: 1
+    folder: "Domexa"
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
