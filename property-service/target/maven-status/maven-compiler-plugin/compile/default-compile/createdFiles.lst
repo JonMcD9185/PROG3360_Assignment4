@@ -1,5 +1,5 @@
-com/domexa/property/metrics/PropertyMetrics.class
-com/domexa/property/PropertyServiceApplication.class
-com/domexa/property/service/PropertyService.class
-com/domexa/property/model/Property.class
-com/domexa/property/controller/PropertyController.class
+com\domexa\property\PropertyServiceApplication.class
+com\domexa\property\metrics\PropertyMetrics.class
+com\domexa\property\service\PropertyService.class
+com\domexa\property\controller\PropertyController.class
+com\domexa\property\model\Property.class

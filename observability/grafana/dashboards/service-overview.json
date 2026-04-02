@@ -28,7 +28,7 @@
       "id": 1,
       "targets": [
         {
-          "expr": "sum(rate(http_server_requests_seconds_count{application=\"property-service\"}[1m]))",
+          "expr": "sum(rate(http_server_requests_seconds_count{job=\"property-service\"}[1m]))",
           "legendFormat": "RPS",
           "refId": "A"
         }
@@ -56,7 +56,7 @@
       "id": 2,
       "targets": [
         {
-          "expr": "histogram_quantile(0.95, sum(rate(http_server_requests_seconds_bucket{application=\"property-service\"}[1m])) by (le))",
+          "expr": "histogram_quantile(0.95, sum(rate(http_server_requests_seconds_bucket{job=\"property-service\"}[1m])) by (le))",
           "legendFormat": "P95",
           "refId": "A"
         }
@@ -84,7 +84,7 @@
       "id": 3,
       "targets": [
         {
-          "expr": "sum(jvm_memory_used_bytes{application=\"property-service\"})",
+          "expr": "sum(jvm_memory_used_bytes{job=\"property-service\"})",
           "legendFormat": "Memory",
           "refId": "A"
         }
@@ -111,7 +111,7 @@
       "id": 4,
       "targets": [
         {
-          "expr": "domexa_property_created_count{application=\"property-service\"}",
+          "expr": "domexa_property_created_count{job=\"property-service\"}",
           "legendFormat": "Created",
           "refId": "A"
         }

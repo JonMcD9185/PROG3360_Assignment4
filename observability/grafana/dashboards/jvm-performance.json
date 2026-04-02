@@ -37,7 +37,7 @@
       },
       "targets": [
         {
-          "expr": "sum(jvm_memory_used_bytes{application=\"property-service\"}) by (area)",
+          "expr": "sum(jvm_memory_used_bytes{job=\"property-service\"}) by (area)",
           "legendFormat": "{{area}}",
           "refId": "A"
         }
@@ -64,7 +64,7 @@
       "id": 2,
       "targets": [
         {
-          "expr": "sum(rate(process_cpu_usage{application=\"property-service\"}[1m]))",
+          "expr": "sum(rate(process_cpu_usage{job=\"property-service\"}[1m]))",
           "legendFormat": "CPU",
           "refId": "A"
         }
